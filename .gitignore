@@ -1,0 +1,6 @@
+.env
+credentials.json
+__pycache__/
+*.pyc
+available_models.txt
+check_models.py

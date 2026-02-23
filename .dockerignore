@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.env
+credentials.json
+*.md
+.git
+.gitignore
+available_models.txt
+check_models.py
+ecosystem.config.json

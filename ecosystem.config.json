@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "goal-tracking-bot",
+      "script": "bot.py",
+      "interpreter": "python3",
+      "restart_delay": 3000,
+      "watch": false,
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  ]
+}
